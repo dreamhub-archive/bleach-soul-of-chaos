@@ -1,0 +1,32 @@
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+// BEGIN_INCLUDE
+#include "Admin.dm"
+#include "attackobjs.dm"
+#include "bar.dm"
+#include "Bleach.dm"
+#include "guild.dm"
+#include "hollow.dm"
+#include "hud.dm"
+#include "Login.dm"
+#include "Mob.dm"
+#include "Obj.dm"
+#include "Procs.dm"
+#include "s_damage2.dm"
+#include "Squads.dm"
+#include "team.dm"
+#include "Tech List.dm"
+#include "tele.dm"
+#include "Tourny System.dm"
+#include "training.dm"
+#include "turf.dm"
+#include "var.dm"
+#include "verbs.dm"
+#include "New Map2.dmp"
+// END_INCLUDE
